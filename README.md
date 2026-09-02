@@ -111,7 +111,7 @@ npm run lint
 npm run build
 ```
 
-As instruções da stack Docker serão adicionadas junto com seu incremento executável. O objetivo é que um clone limpo dependa somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
+A stack local está definida no `compose.yaml`. Um clone limpo depende somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
 
 ### PostgreSQL local
 
@@ -138,6 +138,8 @@ O ciclo completo executa também os testes de integração com PostgreSQL real e
 ```bash
 ./mvnw verify
 ```
+
+No Windows PowerShell, use `.\mvnw.cmd verify`.
 
 ## Progresso inicial
 

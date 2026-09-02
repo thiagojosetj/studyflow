@@ -12,11 +12,11 @@ Cada item deve representar uma mudança útil e, sempre que possível, caber em 
 | SF-006 | Concluído | Iniciar frontend | React/Vite executa; lint e build passam. | `chore(frontend): initialize React application` |
 | SF-006A | Em validação | Criar CI inicial do backend | Workflow configurado para executar `mvn verify` com Java 21; falta o primeiro run no GitHub. | `chore(ci): add initial backend verification` |
 | SF-006B | Em validação | Criar CI inicial do frontend | Workflow configurado para executar `npm ci`, lint e build; falta o primeiro run no GitHub. | `chore(ci): add initial frontend verification` |
-| SF-007 | Em validação | Subir PostgreSQL local | Compose possui banco com healthcheck e configuração fictícia; falta executar o healthcheck porque o Docker Desktop local não iniciou. | `chore(dev): add PostgreSQL container` |
-| SF-008 | Em validação | Configurar JPA e Flyway | JPA, driver e migration estão configurados; falta executar a migration porque o Docker Desktop local não iniciou. | `feat(backend): configure JPA and Flyway` |
+| SF-007 | Concluído | Subir PostgreSQL local | Container PostgreSQL inicia em `127.0.0.1`, passa no healthcheck e aceita conexões. | `chore(dev): add PostgreSQL container` |
+| SF-008 | Concluído | Configurar JPA e Flyway | A aplicação conecta ao PostgreSQL e o Flyway aplica a migration inicial com sucesso. | `feat(backend): configure JPA and Flyway` |
 | SF-009 | Concluído | Criar endpoint de saúde | Endpoint público informa disponibilidade sem dados internos. | `feat(backend): add health endpoint` |
 | SF-010 | Concluído | Padronizar erros | Validação retorna `ProblemDetail` e erros de campo sem stack trace. | `feat(backend): add global error handling` |
 | SF-011 | Concluído | Configurar OpenAPI | Swagger UI documenta o endpoint existente. | `docs(api): configure OpenAPI` |
-| SF-011A | Em validação | Introduzir Testcontainers | O teste com PostgreSQL real está implementado e integrado ao `mvn verify`; falta executá-lo porque o Docker Desktop local não iniciou. | `test(backend): validate migrations with PostgreSQL` |
+| SF-011A | Concluído | Introduzir Testcontainers | `mvn verify` executa três testes de integração contra um PostgreSQL 17 descartável. | `test(backend): validate migrations with PostgreSQL` |
 
 O backlog completo será convertido em issues de forma gradual, evitando dezenas de issues vazias antes do início de cada fase.
