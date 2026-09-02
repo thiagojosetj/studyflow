@@ -7,7 +7,7 @@ Cada item deve representar uma mudança útil e, sempre que possível, caber em 
 | SF-001 | Concluído | Registrar escopo | README e escopo descrevem problema, usuários, MVP e itens adiados. | `docs: define StudyFlow MVP scope` |
 | SF-002 | Concluído | Registrar decisões | Monorepo, monólito modular e divisão Keycloak/PostgreSQL estão explicados. | `docs: record initial architecture decisions` |
 | SF-003 | Concluído | Estruturar repositório | Pastas principais, `.gitignore` e padrões de texto existem. | `chore: initialize repository structure` |
-| SF-004 | Pendente | Iniciar backend | Java 21, Spring Boot e Maven Wrapper executam; contexto carrega. | `chore(backend): initialize Spring Boot application` |
+| SF-004 | Concluído | Iniciar backend | Java 21, Spring Boot e Maven Wrapper executam; contexto carrega. | `chore(backend): initialize Spring Boot application` |
 | SF-005 | Pendente | Criar política de paginação | Política útil possui testes JUnit para padrão, máximo e entradas inválidas. | `feat(backend): add pagination policy` |
 | SF-006 | Pendente | Iniciar frontend | React/Vite executa; lint e build passam. | `chore(frontend): initialize React application` |
 | SF-006A | Pendente | Criar CI inicial do backend | GitHub Actions executa `mvn verify` com Java 21. | `chore(ci): add initial backend verification` |

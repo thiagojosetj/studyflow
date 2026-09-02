@@ -28,7 +28,7 @@ Chat, notificações, anexos, gamificação, microsserviços e integrações ext
 
 ### Backend
 
-- Java 21 e Spring Boot;
+- Java 21 e Spring Boot 4.1.1;
 - Spring Web, Validation, Data JPA, Security e OAuth2 Resource Server;
 - PostgreSQL e Flyway;
 - JUnit, Mockito, MockMvc e Testcontainers;
@@ -63,7 +63,25 @@ O backend será um monólito modular organizado por funcionalidade. Consulte [a 
 
 ## Execução
 
-As instruções executáveis serão mantidas conforme cada parte da fundação for adicionada. O objetivo é que um clone limpo dependa somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
+### Backend
+
+Pré-requisito: Java 21. O Maven é baixado pelo wrapper do próprio projeto.
+
+No Linux ou macOS:
+
+```bash
+cd backend
+./mvnw test
+```
+
+No Windows PowerShell:
+
+```powershell
+cd backend
+.\mvnw.cmd test
+```
+
+As instruções do frontend e da stack Docker serão adicionadas junto com seus incrementos executáveis. O objetivo é que um clone limpo dependa somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
 
 ## Progresso inicial
 
@@ -78,4 +96,3 @@ Este é um projeto pessoal e inteiramente fictício. Ele não utiliza código, r
 - o frontend será cliente público com PKCE e sem client secret;
 - permissões serão verificadas no backend;
 - exemplos e screenshots utilizarão somente dados fictícios.
-
