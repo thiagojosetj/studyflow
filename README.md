@@ -59,7 +59,7 @@ studyflow/
 └── .github/workflows/    # Integração contínua
 ```
 
-O backend será um monólito modular organizado por funcionalidade. Consulte [a arquitetura](docs/architecture.md) e [as decisões registradas](docs/decisions/).
+O backend será um monólito modular organizado por funcionalidade. Consulte [a arquitetura](docs/architecture.md), [as decisões registradas](docs/decisions/) e [o guia detalhado de desenvolvimento local](docs/local-development.md).
 
 ## Execução
 
@@ -112,6 +112,8 @@ npm run build
 ```
 
 A stack local está definida no `compose.yaml`. Um clone limpo depende somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
+
+Para abrir o monorepositório no IntelliJ IDEA, usar as configurações compartilhadas da pasta `.run` e entender cada forma de teste, siga [o guia de desenvolvimento local](docs/local-development.md).
 
 ### PostgreSQL local
 
