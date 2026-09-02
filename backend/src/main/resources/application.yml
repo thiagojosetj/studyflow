@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: studyflow-api
+  datasource:
+    url: ${STUDYFLOW_DB_URL:jdbc:postgresql://localhost:5432/studyflow}
+    username: ${STUDYFLOW_DB_USER:studyflow}
+    password: ${STUDYFLOW_DB_PASSWORD:studyflow_local_password}
+  flyway:
+    enabled: true
+    create-schemas: true
+    default-schema: studyflow
+    schemas: studyflow
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_schema: studyflow
+

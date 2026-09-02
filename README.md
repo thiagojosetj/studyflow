@@ -81,6 +81,13 @@ cd backend
 .\mvnw.cmd test
 ```
 
+Com o PostgreSQL local saudável, a API poderá ser iniciada com:
+
+```powershell
+cd backend
+.\mvnw.cmd spring-boot:run
+```
+
 ### Frontend
 
 Pré-requisito: Node.js 22.22 ou superior. Node 24 é a versão recomendada no arquivo `.nvmrc`.
