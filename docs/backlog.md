@@ -16,7 +16,7 @@ Cada item deve representar uma mudança útil e, sempre que possível, caber em 
 | SF-008 | Em validação | Configurar JPA e Flyway | JPA, driver e migration estão configurados; falta executar a migration porque o Docker Desktop local não iniciou. | `feat(backend): configure JPA and Flyway` |
 | SF-009 | Concluído | Criar endpoint de saúde | Endpoint público informa disponibilidade sem dados internos. | `feat(backend): add health endpoint` |
 | SF-010 | Concluído | Padronizar erros | Validação retorna `ProblemDetail` e erros de campo sem stack trace. | `feat(backend): add global error handling` |
-| SF-011 | Pendente | Configurar OpenAPI | Swagger UI documenta o endpoint existente. | `docs(api): configure OpenAPI` |
+| SF-011 | Concluído | Configurar OpenAPI | Swagger UI documenta o endpoint existente. | `docs(api): configure OpenAPI` |
 | SF-011A | Pendente | Introduzir Testcontainers | PostgreSQL real valida a migration inicial localmente e na CI. | `test(backend): validate migrations with PostgreSQL` |
 
 O backlog completo será convertido em issues de forma gradual, evitando dezenas de issues vazias antes do início de cada fase.

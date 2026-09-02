@@ -88,6 +88,12 @@ cd backend
 .\mvnw.cmd spring-boot:run
 ```
 
+Com a API em execução:
+
+- Swagger UI: `http://localhost:8080/swagger-ui.html`
+- contrato OpenAPI: `http://localhost:8080/v3/api-docs`
+- saúde da API: `http://localhost:8080/api/v1/health`
+
 ### Frontend
 
 Pré-requisito: Node.js 22.22 ou superior. Node 24 é a versão recomendada no arquivo `.nvmrc`.
