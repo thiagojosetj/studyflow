@@ -15,7 +15,7 @@ Cada item deve representar uma mudança útil e, sempre que possível, caber em 
 | SF-007 | Em validação | Subir PostgreSQL local | Compose possui banco com healthcheck e configuração fictícia; falta executar o healthcheck porque o Docker Desktop local não iniciou. | `chore(dev): add PostgreSQL container` |
 | SF-008 | Em validação | Configurar JPA e Flyway | JPA, driver e migration estão configurados; falta executar a migration porque o Docker Desktop local não iniciou. | `feat(backend): configure JPA and Flyway` |
 | SF-009 | Concluído | Criar endpoint de saúde | Endpoint público informa disponibilidade sem dados internos. | `feat(backend): add health endpoint` |
-| SF-010 | Pendente | Padronizar erros | Validação retorna `ProblemDetail` e erros de campo sem stack trace. | `feat(backend): add global error handling` |
+| SF-010 | Concluído | Padronizar erros | Validação retorna `ProblemDetail` e erros de campo sem stack trace. | `feat(backend): add global error handling` |
 | SF-011 | Pendente | Configurar OpenAPI | Swagger UI documenta o endpoint existente. | `docs(api): configure OpenAPI` |
 | SF-011A | Pendente | Introduzir Testcontainers | PostgreSQL real valida a migration inicial localmente e na CI. | `test(backend): validate migrations with PostgreSQL` |
 
