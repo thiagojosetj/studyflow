@@ -17,6 +17,6 @@ Cada item deve representar uma mudança útil e, sempre que possível, caber em 
 | SF-009 | Concluído | Criar endpoint de saúde | Endpoint público informa disponibilidade sem dados internos. | `feat(backend): add health endpoint` |
 | SF-010 | Concluído | Padronizar erros | Validação retorna `ProblemDetail` e erros de campo sem stack trace. | `feat(backend): add global error handling` |
 | SF-011 | Concluído | Configurar OpenAPI | Swagger UI documenta o endpoint existente. | `docs(api): configure OpenAPI` |
-| SF-011A | Pendente | Introduzir Testcontainers | PostgreSQL real valida a migration inicial localmente e na CI. | `test(backend): validate migrations with PostgreSQL` |
+| SF-011A | Em validação | Introduzir Testcontainers | O teste com PostgreSQL real está implementado e integrado ao `mvn verify`; falta executá-lo porque o Docker Desktop local não iniciou. | `test(backend): validate migrations with PostgreSQL` |
 
 O backlog completo será convertido em issues de forma gradual, evitando dezenas de issues vazias antes do início de cada fase.

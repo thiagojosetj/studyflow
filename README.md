@@ -124,6 +124,21 @@ docker compose ps
 
 Detalhes e comandos de encerramento estão em [infra/README.md](infra/README.md).
 
+### Testes do backend
+
+Os testes rápidos não exigem Docker:
+
+```bash
+cd backend
+./mvnw test
+```
+
+O ciclo completo executa também os testes de integração com PostgreSQL real e, por isso, exige Docker:
+
+```bash
+./mvnw verify
+```
+
 ## Progresso inicial
 
 O primeiro marco e seus critérios de aceite estão em [docs/backlog.md](docs/backlog.md). Nenhum commit será criado apenas para simular atividade: cada alteração deve entregar documentação, comportamento, teste ou infraestrutura útil.
