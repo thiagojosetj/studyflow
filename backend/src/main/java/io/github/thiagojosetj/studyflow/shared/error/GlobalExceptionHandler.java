@@ -9,9 +9,11 @@ import jakarta.servlet.http.HttpServletRequest;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ProblemDetail;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
+import org.springframework.web.ErrorResponse;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
@@ -92,6 +94,10 @@ public class GlobalExceptionHandler {
             Exception exception,
             HttpServletRequest request
     ) {
+        if (exception instanceof ErrorResponse errorResponse) {
+            return handleFrameworkError(errorResponse, request);
+        }
+
         LOGGER.error("Unexpected error while processing a request.", exception);
 
         ProblemDetail problem = createProblem(
@@ -105,8 +111,36 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(problem);
     }
 
+    private ResponseEntity<ProblemDetail> handleFrameworkError(
+            ErrorResponse errorResponse,
+            HttpServletRequest request
+    ) {
+        HttpStatusCode status = errorResponse.getStatusCode();
+        HttpStatus httpStatus = HttpStatus.resolve(status.value());
+        String title = httpStatus == null ? "Request failed" : httpStatus.getReasonPhrase();
+        String detail = switch (status.value()) {
+            case 400 -> "The request is invalid.";
+            case 404 -> "The requested resource was not found.";
+            case 405 -> "The HTTP method is not supported for this resource.";
+            case 415 -> "The request media type is not supported.";
+            default -> "The request could not be processed.";
+        };
+
+        ProblemDetail problem = createProblem(
+                status,
+                URI.create("urn:studyflow:problem:http-" + status.value()),
+                title,
+                detail,
+                request
+        );
+
+        return ResponseEntity.status(status)
+                .headers(errorResponse.getHeaders())
+                .body(problem);
+    }
+
     private ProblemDetail createProblem(
-            HttpStatus status,
+            HttpStatusCode status,
             URI type,
             String title,
             String detail,

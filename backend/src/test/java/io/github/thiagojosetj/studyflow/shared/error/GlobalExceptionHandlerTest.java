@@ -93,6 +93,24 @@ class GlobalExceptionHandlerTest {
                 .andExpect(jsonPath("$.exception").doesNotExist())
                 .andExpect(jsonPath("$.stackTrace").doesNotExist());
     }
+
+    @Test
+    void shouldPreserveNotFoundStatusForUnknownRoutes() throws Exception {
+        mockMvc.perform(get("/test/unknown-route"))
+                .andExpect(status().isNotFound())
+                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_PROBLEM_JSON))
+                .andExpect(jsonPath("$.status").value(404))
+                .andExpect(jsonPath("$.instance").value("/test/unknown-route"));
+    }
+
+    @Test
+    void shouldPreserveMethodNotAllowedStatus() throws Exception {
+        mockMvc.perform(post("/test/pagination-error"))
+                .andExpect(status().isMethodNotAllowed())
+                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_PROBLEM_JSON))
+                .andExpect(jsonPath("$.status").value(405))
+                .andExpect(jsonPath("$.instance").value("/test/pagination-error"));
+    }
 }
 
 @RestController
