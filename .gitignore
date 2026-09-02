@@ -4,6 +4,10 @@
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+*.keystore
 
 # Java and Maven
 backend/target/
@@ -31,4 +35,3 @@ Thumbs.db
 test-results/
 reports/
 .docker/
-
