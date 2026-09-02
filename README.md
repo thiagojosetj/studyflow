@@ -100,6 +100,17 @@ npm run build
 
 As instruções da stack Docker serão adicionadas junto com seu incremento executável. O objetivo é que um clone limpo dependa somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
 
+### PostgreSQL local
+
+Com o Docker em execução, copie `.env.example` para `.env` e inicie o banco:
+
+```bash
+docker compose up -d postgres
+docker compose ps
+```
+
+Detalhes e comandos de encerramento estão em [infra/README.md](infra/README.md).
+
 ## Progresso inicial
 
 O primeiro marco e seus critérios de aceite estão em [docs/backlog.md](docs/backlog.md). Nenhum commit será criado apenas para simular atividade: cada alteração deve entregar documentação, comportamento, teste ou infraestrutura útil.
