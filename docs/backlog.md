@@ -9,7 +9,7 @@ Cada item deve representar uma mudança útil e, sempre que possível, caber em 
 | SF-003 | Concluído | Estruturar repositório | Pastas principais, `.gitignore` e padrões de texto existem. | `chore: initialize repository structure` |
 | SF-004 | Concluído | Iniciar backend | Java 21, Spring Boot e Maven Wrapper executam; contexto carrega. | `chore(backend): initialize Spring Boot application` |
 | SF-005 | Concluído | Criar política de paginação | Política útil possui testes JUnit para padrão, máximo e entradas inválidas. | `feat(backend): add pagination policy` |
-| SF-006 | Pendente | Iniciar frontend | React/Vite executa; lint e build passam. | `chore(frontend): initialize React application` |
+| SF-006 | Concluído | Iniciar frontend | React/Vite executa; lint e build passam. | `chore(frontend): initialize React application` |
 | SF-006A | Pendente | Criar CI inicial do backend | GitHub Actions executa `mvn verify` com Java 21. | `chore(ci): add initial backend verification` |
 | SF-006B | Pendente | Criar CI inicial do frontend | GitHub Actions executa `npm ci`, lint e build. | `chore(ci): add initial frontend verification` |
 | SF-007 | Pendente | Subir PostgreSQL local | Compose possui banco com healthcheck e configuração fictícia. | `chore(dev): add PostgreSQL container` |

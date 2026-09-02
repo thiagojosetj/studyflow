@@ -13,7 +13,7 @@ O projeto precisa utilizar versões estáveis, compatíveis com Java LTS e repro
 - Spring Boot 4.1.1;
 - Maven Wrapper gerado pelo Spring Initializr;
 - Node.js 22.22 ou superior, com Node 24 recomendado;
-- versões estáveis de React e Vite registradas pelo lockfile.
+- React 19.2.8 e Vite 8.2.2, com versões resolvidas registradas pelo lockfile.
 
 O Spring Boot gerenciará as versões de suas dependências sempre que possível. Dependências do frontend serão instaladas com versão exata no lockfile.
 
@@ -29,4 +29,3 @@ O Spring Boot gerenciará as versões de suas dependências sempre que possível
 - [Spring Boot — requisitos do sistema](https://docs.spring.io/spring-boot/system-requirements.html)
 - [Spring Boot 4.1.1 — release](https://github.com/spring-projects/spring-boot/releases/tag/v4.1.1)
 - [Vite — guia oficial](https://vite.dev/guide/)
-

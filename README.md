@@ -36,7 +36,7 @@ Chat, notificações, anexos, gamificação, microsserviços e integrações ext
 
 ### Frontend
 
-- React e Vite com JavaScript;
+- React 19 e Vite 8 com JavaScript;
 - Material UI;
 - TanStack Query;
 - React Router;
@@ -81,7 +81,24 @@ cd backend
 .\mvnw.cmd test
 ```
 
-As instruções do frontend e da stack Docker serão adicionadas junto com seus incrementos executáveis. O objetivo é que um clone limpo dependa somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
+### Frontend
+
+Pré-requisito: Node.js 22.22 ou superior. Node 24 é a versão recomendada no arquivo `.nvmrc`.
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+Verificações locais:
+
+```bash
+npm run lint
+npm run build
+```
+
+As instruções da stack Docker serão adicionadas junto com seu incremento executável. O objetivo é que um clone limpo dependa somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
 
 ## Progresso inicial
 

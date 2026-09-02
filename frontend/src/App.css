@@ -1,0 +1,246 @@
+.app-shell {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink-strong);
+  font-size: 1.05rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+  color: white;
+  background: var(--brand-color);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.development-label {
+  padding: 7px 11px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  color: var(--ink-muted);
+  background: rgba(255, 255, 255, 0.72);
+  font-size: 0.78rem;
+  font-weight: 650;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.75fr);
+  gap: clamp(40px, 8vw, 96px);
+  align-items: center;
+  min-height: 570px;
+  padding: 72px 0;
+}
+
+.eyebrow,
+.milestone-kicker {
+  margin: 0 0 18px;
+  color: var(--brand-color);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 760px;
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: clamp(3.2rem, 7vw, 6.5rem);
+  font-weight: 760;
+  letter-spacing: -0.065em;
+  line-height: 0.96;
+}
+
+.hero-description {
+  max-width: 650px;
+  margin: 32px 0 0;
+  color: var(--ink-muted);
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  line-height: 1.7;
+}
+
+.milestone {
+  padding: 30px;
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  background: var(--surface-color);
+  box-shadow: 0 28px 70px rgba(21, 45, 78, 0.11);
+}
+
+.milestone-kicker {
+  margin-bottom: 10px;
+}
+
+.milestone h2 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 1.7rem;
+  letter-spacing: -0.035em;
+}
+
+.milestone ul {
+  display: grid;
+  gap: 16px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.milestone li {
+  display: grid;
+  grid-template-columns: 10px 1fr;
+  gap: 12px;
+  align-items: center;
+  color: var(--ink-muted);
+  font-size: 0.94rem;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border: 2px solid #b7c0cb;
+  border-radius: 50%;
+}
+
+.status-dot--done {
+  border-color: var(--success-color);
+  background: var(--success-color);
+  box-shadow: 0 0 0 4px rgba(28, 138, 99, 0.12);
+}
+
+.foundations {
+  padding: 88px 0 110px;
+  border-top: 1px solid var(--border-color);
+}
+
+.section-heading {
+  max-width: 660px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  letter-spacing: -0.05em;
+  line-height: 1.06;
+}
+
+.foundation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 48px;
+}
+
+.foundation-card {
+  min-height: 210px;
+  padding: 28px;
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.card-number {
+  color: var(--brand-color);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.foundation-card h3 {
+  margin: 50px 0 12px;
+  color: var(--ink-strong);
+  font-size: 1.15rem;
+}
+
+.foundation-card p {
+  margin: 0;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px 0 40px;
+  border-top: 1px solid var(--border-color);
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .app-shell {
+    width: min(100% - 28px, 680px);
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 72px 0 80px;
+  }
+
+  .foundation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foundation-card {
+    min-height: 170px;
+  }
+
+  .foundation-card h3 {
+    margin-top: 36px;
+  }
+}
+
+@media (max-width: 520px) {
+  .topbar {
+    min-height: 70px;
+  }
+
+  .development-label {
+    max-width: 115px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 16vw, 4.3rem);
+  }
+
+  .milestone {
+    padding: 24px;
+  }
+
+  .foundations {
+    padding: 72px 0 84px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
