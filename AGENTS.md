@@ -5,11 +5,11 @@ Este arquivo orienta agentes de desenvolvimento que trabalhem neste repositório
 ## Contexto do projeto
 
 - **Nome:** StudyFlow
-- **Tipo:** projeto pessoal, fictício e público para estudo e portfólio
+- **Tipo:** projeto pessoal, fictício e destinado a ser público para estudo e portfólio
 - **Produto:** plataforma colaborativa para organizar grupos de estudo, matérias, tarefas e progresso
 - **Desenvolvedor:** iniciante/intermediário; explique conceitos novos com clareza técnica
 - **Ambiente principal:** Windows, PowerShell, Git Bash e IntelliJ IDEA
-- **Repositório:** `https://github.com/thiagojosetj/studyflow`
+- **Repositório planejado:** `https://github.com/thiagojosetj/studyflow`
 - **Idioma:** documentação e interface em português; identificadores de código, commits e contrato técnico em inglês
 
 O objetivo é demonstrar competências reais em pequenos incrementos úteis. Não acrescente complexidade, tecnologias ou atividade Git apenas para o projeto parecer mais avançado.
@@ -123,7 +123,7 @@ Não use a necessidade de aprovação para interromper mudanças normais e não 
 - Não coloque secrets no frontend. Tudo enviado ao navegador deve ser tratado como público.
 - Valide entrada, autenticação e autorização no backend.
 - Não exponha stack traces, SQL, tokens, detalhes internos ou dados sensíveis em erros e logs.
-- Antes de mudar autenticação, autorização ou configuração sensível, explique o impacto.
+- Antes de mudar materialmente a estratégia de autenticação/autorização ou realizar uma alteração sensível fora do incremento já aprovado, explique a abordagem e o impacto e aguarde aprovação explícita. Implementações normais já solicitadas podem prosseguir e ser explicadas na entrega.
 - Se encontrar uma vulnerabilidade relevante, informe-a mesmo que a correção fique fora do escopo.
 
 ## Dependências
@@ -173,6 +173,16 @@ user.name=Thiago Jose
 user.email=thiago18122003@gmail.com
 ```
 
+Antes de iniciar alterações relevantes em um repositório com remoto configurado:
+
+1. verifique o estado do repositório com `git status`;
+2. confirme a branch atual com `git branch --show-current`;
+3. execute `git fetch` para atualizar as referências remotas sem modificar o working tree;
+4. verifique se `origin/main` possui commits que ainda não estão presentes na branch atual;
+5. se houver atualizações relevantes na `origin/main`, informe o usuário antes de integrar qualquer alteração.
+
+Não faça merge ou rebase da `main` automaticamente para atualizar a branch atual. Caso a integração seja recomendada, explique a situação e aguarde autorização.
+
 Antes de commitar, confirme a identidade e revise o diff. Separe commits por unidade lógica real e use Conventional Commits em inglês, seguindo o histórico existente:
 
 ```text
@@ -184,7 +194,9 @@ refactor: ...
 chore: ...
 ```
 
-Um escopo opcional pode ser usado, como `feat(backend): ...`. Não crie commit apenas porque uma sessão terminou; crie quando houver incremento coerente e verificável dentro de uma implementação solicitada.
+Um escopo opcional pode ser usado, como `feat(backend): ...`.
+
+Não crie commits apenas porque uma sessão terminou. Dentro de uma implementação já solicitada, commits podem ser criados quando representarem unidades lógicas reais, coerentes e verificadas. Antes de qualquer push, aguarde aprovação explícita.
 
 Não criar ou trocar branch, fazer merge/rebase, restaurar arquivos, limpar arquivos não rastreados ou reescrever histórico sem explicar a necessidade. São proibidos por padrão:
 
