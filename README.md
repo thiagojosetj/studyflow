@@ -1,0 +1,81 @@
+# StudyFlow
+
+> Plataforma full stack para organização colaborativa de estudos, com grupos, matérias, tarefas, progresso e permissões contextuais.
+
+**Status:** fundação técnica em desenvolvimento. O repositório ainda não representa um MVP concluído.
+
+## Visão geral
+
+O StudyFlow ajuda grupos de estudo a organizar matérias, distribuir tarefas e acompanhar o progresso em um único lugar. O projeto foi criado para praticar e demonstrar desenvolvimento backend Java e full stack com regras de negócio, segurança e testes automatizados.
+
+Um usuário poderá ser proprietário em um grupo, organizador em outro e membro em um terceiro. A identidade será gerenciada pelo Keycloak; as permissões específicas de cada grupo ficarão no PostgreSQL.
+
+> **English summary:** StudyFlow is a collaborative study planning platform built with Java, Spring Boot, PostgreSQL, Keycloak and React. It focuses on contextual authorization, tested business rules, REST API design, responsive UI, Docker and CI.
+
+## Escopo do MVP
+
+- autenticação com Keycloak e JWT;
+- perfis locais vinculados ao claim `sub`;
+- grupos e participantes com os papéis `OWNER`, `ORGANIZER` e `MEMBER`;
+- matérias e tarefas com prioridade, responsável, prazo e status;
+- filtros, paginação e resumo de progresso;
+- interface responsiva com estados de carregamento, vazio e erro;
+- documentação OpenAPI, testes automatizados, Docker Compose e CI.
+
+Chat, notificações, anexos, gamificação, microsserviços e integrações externas não fazem parte do primeiro MVP.
+
+## Tecnologias planejadas
+
+### Backend
+
+- Java 21 e Spring Boot;
+- Spring Web, Validation, Data JPA, Security e OAuth2 Resource Server;
+- PostgreSQL e Flyway;
+- JUnit, Mockito, MockMvc e Testcontainers;
+- springdoc OpenAPI e Maven Wrapper.
+
+### Frontend
+
+- React e Vite com JavaScript;
+- Material UI;
+- TanStack Query;
+- React Router;
+- integração com Keycloak usando Authorization Code e PKCE.
+
+### Infraestrutura
+
+- Docker Compose;
+- GitHub Actions;
+- monorepositório com backend e frontend independentes.
+
+## Estrutura
+
+```text
+studyflow/
+├── backend/              # API Spring Boot
+├── frontend/             # SPA React
+├── infra/                # PostgreSQL e Keycloak para desenvolvimento
+├── docs/                 # Escopo e decisões técnicas
+└── .github/workflows/    # Integração contínua
+```
+
+O backend será um monólito modular organizado por funcionalidade. Consulte [a arquitetura](docs/architecture.md) e [as decisões registradas](docs/decisions/).
+
+## Execução
+
+As instruções executáveis serão mantidas conforme cada parte da fundação for adicionada. O objetivo é que um clone limpo dependa somente de Git, Java 21, Node compatível e, para a stack completa, Docker.
+
+## Progresso inicial
+
+O primeiro marco e seus critérios de aceite estão em [docs/backlog.md](docs/backlog.md). Nenhum commit será criado apenas para simular atividade: cada alteração deve entregar documentação, comportamento, teste ou infraestrutura útil.
+
+## Dados e segurança
+
+Este é um projeto pessoal e inteiramente fictício. Ele não utiliza código, regras, dados, URLs, credenciais ou qualquer informação de sistemas profissionais ou institucionais.
+
+- senhas não serão armazenadas pela aplicação;
+- segredos e tokens não serão versionados;
+- o frontend será cliente público com PKCE e sem client secret;
+- permissões serão verificadas no backend;
+- exemplos e screenshots utilizarão somente dados fictícios.
+

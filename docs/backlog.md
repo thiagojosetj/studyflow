@@ -1,0 +1,22 @@
+# Backlog — primeiro marco
+
+Cada item deve representar uma mudança útil e, sempre que possível, caber em até três horas. O commit sugerido somente será usado quando o repositório estiver em estado coerente e verificável.
+
+| ID | Estado | Incremento | Critério de aceite | Commit sugerido |
+|---|---|---|---|---|
+| SF-001 | Concluído | Registrar escopo | README e escopo descrevem problema, usuários, MVP e itens adiados. | `docs: define StudyFlow MVP scope` |
+| SF-002 | Concluído | Registrar decisões | Monorepo, monólito modular e divisão Keycloak/PostgreSQL estão explicados. | `docs: record initial architecture decisions` |
+| SF-003 | Pendente | Estruturar repositório | Pastas principais, `.gitignore` e padrões de texto existem. | `chore: initialize repository structure` |
+| SF-004 | Pendente | Iniciar backend | Java 21, Spring Boot e Maven Wrapper executam; contexto carrega. | `chore(backend): initialize Spring Boot application` |
+| SF-005 | Pendente | Criar política de paginação | Política útil possui testes JUnit para padrão, máximo e entradas inválidas. | `feat(backend): add pagination policy` |
+| SF-006 | Pendente | Iniciar frontend | React/Vite executa; lint e build passam. | `chore(frontend): initialize React application` |
+| SF-006A | Pendente | Criar CI inicial do backend | GitHub Actions executa `mvn verify` com Java 21. | `chore(ci): add initial backend verification` |
+| SF-006B | Pendente | Criar CI inicial do frontend | GitHub Actions executa `npm ci`, lint e build. | `chore(ci): add initial frontend verification` |
+| SF-007 | Pendente | Subir PostgreSQL local | Compose possui banco com healthcheck e configuração fictícia. | `chore(dev): add PostgreSQL container` |
+| SF-008 | Pendente | Configurar JPA e Flyway | Migration inicial executa em banco vazio. | `feat(backend): configure JPA and Flyway` |
+| SF-009 | Pendente | Criar endpoint de saúde | Endpoint público informa disponibilidade sem dados internos. | `feat(backend): add health endpoint` |
+| SF-010 | Pendente | Padronizar erros | Validação retorna `ProblemDetail` e erros de campo sem stack trace. | `feat(backend): add global error handling` |
+| SF-011 | Pendente | Configurar OpenAPI | Swagger UI documenta o endpoint existente. | `docs(api): configure OpenAPI` |
+| SF-011A | Pendente | Introduzir Testcontainers | PostgreSQL real valida a migration inicial localmente e na CI. | `test(backend): validate migrations with PostgreSQL` |
+
+O backlog completo será convertido em issues de forma gradual, evitando dezenas de issues vazias antes do início de cada fase.
