@@ -2,7 +2,7 @@
 
 > Plataforma full stack para organização colaborativa de estudos, com grupos, matérias, tarefas, progresso e permissões contextuais.
 
-**Status:** fundação técnica em desenvolvimento. O repositório ainda não representa um MVP concluído.
+**Status: fundação técnica — pausado.** O que existe hoje é a base do projeto: endpoint de health, tratamento de erros com ProblemDetail, migrations com Flyway, testes de integração com Testcontainers e uma página React inicial. Autenticação, grupos, matérias e tarefas ainda não foram implementados.
 
 ## Visão geral
 
@@ -10,7 +10,7 @@ O StudyFlow ajuda grupos de estudo a organizar matérias, distribuir tarefas e a
 
 Um usuário poderá ser proprietário em um grupo, organizador em outro e membro em um terceiro. A identidade será gerenciada pelo Keycloak; as permissões específicas de cada grupo ficarão no PostgreSQL.
 
-> **English summary:** StudyFlow is a collaborative study planning platform built with Java, Spring Boot, PostgreSQL, Keycloak and React. It focuses on contextual authorization, tested business rules, REST API design, responsive UI, Docker and CI.
+> **English summary:** StudyFlow is a planned collaborative study platform (Java, Spring Boot, PostgreSQL, React). Current state, paused: technical foundation only — health endpoint, ProblemDetail error handling, Flyway migrations, Testcontainers integration tests and a static React page. Planned: Keycloak authentication, groups, subjects and tasks with contextual authorization.
 
 ## Escopo do MVP
 
@@ -54,7 +54,7 @@ Chat, notificações, anexos, gamificação, microsserviços e integrações ext
 studyflow/
 ├── backend/              # API Spring Boot
 ├── frontend/             # SPA React
-├── infra/                # PostgreSQL e Keycloak para desenvolvimento
+├── infra/                # PostgreSQL para desenvolvimento (Keycloak planejado)
 ├── docs/                 # Escopo e decisões técnicas
 └── .github/workflows/    # Integração contínua
 ```

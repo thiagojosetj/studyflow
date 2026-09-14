@@ -19,14 +19,14 @@ Ainda não foram implementados login, Keycloak, usuários, grupos, matérias, ta
 
 ## Ferramentas necessárias
 
-| Ferramenta | Versão do projeto | Detectada neste computador |
-|---|---:|---:|
-| IntelliJ IDEA | versão atual com suporte a Java/Maven | 2026.2.1 |
-| Java JDK | 21 | 21.0.10 |
-| Node.js | 22.22 ou superior | 24.15.0 |
-| npm | compatível com o Node | 11.12.1 |
-| Docker Desktop | versão atual | 4.89.0 |
-| Docker Engine | versão atual | 29.7.2 |
+| Ferramenta | Versão do projeto |
+|---|---:|
+| IntelliJ IDEA | versão atual com suporte a Java/Maven |
+| Java JDK | 21 |
+| Node.js | 22.22 ou superior |
+| npm | compatível com o Node |
+| Docker Desktop | versão atual |
+| Docker Engine | versão atual |
 
 O Maven não precisa ser instalado globalmente: o repositório contém Maven Wrapper e fixa o Maven 3.9.16.
 
@@ -69,9 +69,9 @@ docker compose version
 2. Selecione a pasta raiz `studyflow`, e não apenas `backend` ou `frontend`.
 3. Confirme **Trust Project** se a IDE perguntar.
 4. Aguarde a indexação. O `backend/pom.xml` deve ser reconhecido como projeto Maven. Se não for, clique nele com o botão direito e escolha **Add as Maven Project**.
-5. Em **File > Project Structure > Project**, escolha o JDK 21. Neste computador ele está em `C:\Program Files\Java\jdk-21.0.10`.
+5. Em **File > Project Structure > Project**, escolha o JDK 21 instalado.
 6. Em **Settings > Build, Execution, Deployment > Build Tools > Maven**, selecione **Maven Wrapper** e use o JDK 21 para importação e execução.
-7. Em **Settings > Languages & Frameworks > JavaScript Runtime**, confirme o Node instalado em `C:\Program Files\nodejs\node.exe`.
+7. Em **Settings > Languages & Frameworks > JavaScript Runtime**, confirme o Node.js instalado.
 
 O repositório contém configurações compartilhadas na pasta `.run`. Depois da importação, elas aparecem no seletor ao lado dos botões Run e Debug:
 
