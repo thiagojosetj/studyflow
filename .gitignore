@@ -1,3 +1,6 @@
+# Local development assistant instructions
+AGENTS.md
+
 # Environment and secrets
 .env
 .env.*
